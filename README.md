@@ -4,6 +4,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/readme/logo.svg" alt="R monogram, the site icon" width="72" height="72" />
+</p>
+
+<p align="center">
   <a href="https://rrushikeshp89.github.io">
     <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=19&pause=1400&color=2F8F6B&center=true&vCenter=true&width=760&lines=Full-stack+TypeScript%2C+enforced+on+the+server;Every+number+on+the+page+links+to+its+proof;WCAG+2.2+AA+%C2%B7+Lighthouse+99%2B+%C2%B7+172+end-to-end+checks;Static%2C+fast+and+tested+exactly+as+it+ships" alt="Full-stack TypeScript, enforced on the server. Every number links to its proof." />
   </a>
